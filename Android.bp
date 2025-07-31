@@ -24,6 +24,22 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+	name: "liblog",
+	owner: "xiaomi",
+	strip: {
+		none: true,
+	},
+	target: {
+		android_arm64: {
+			srcs: ["proprietary/system/lib/liblog.so"],
+		},
+	},
+	compile_multilib: "32",
+	check_elf_files: false,
+	prefer: true,
+}
+
+cc_prebuilt_library_shared {
 	name: "vendor.mediatek.hardware.videotelephony@1.0-impl",
 	owner: "xiaomi",
 	strip: {
@@ -229,7 +245,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-	name: "libsink_xiaomi",
+	name: "libsink-xiaomi",
 	stem: "libsink",
 	owner: "xiaomi",
 	strip: {

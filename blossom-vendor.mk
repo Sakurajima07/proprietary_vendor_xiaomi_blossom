@@ -876,7 +876,7 @@ PRODUCT_PACKAGES += \
     libmtk_vt_service \
     libmtk_vt_wrapper \
     libsignal \
-    libsink \
+    libsink-xiaomi \
     libsource \
     libvcodec_cap \
     libvcodec_capenc \
